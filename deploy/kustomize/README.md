@@ -12,6 +12,12 @@ This is the source of truth for Kubernetes deployment.
 skaffold dev
 ```
 
+Or compare the same Kustomize config with Tilt:
+
+```bash
+tilt up
+```
+
 The app is port-forwarded to:
 
 ```text
