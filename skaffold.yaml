@@ -9,7 +9,7 @@ build:
     push: false
     useBuildkit: true
   artifacts:
-    - image: job-ops
+    - image: docker.io/menglincoding/job-ops
       docker:
         dockerfile: Dockerfile
 manifests:
