@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: job-ops-config
+data:
+  NODE_ENV: production
+  PORT: "3001"
+  PYTHON_PATH: /usr/bin/python3
+  DATA_DIR: /app/data
+  CODEX_HOME: /app/codex-home
+  JOBOPS_PUBLIC_BASE_URL: https://jobops.example.com

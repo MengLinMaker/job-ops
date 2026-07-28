@@ -1,0 +1,14 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: job-ops
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - deployment.yaml
+  - ingress.yaml
+  - pvc.yaml
+  - service.yaml
+images:
+  - name: docker.io/menglincoding/job-ops
+    newName: docker.io/menglincoding/job-ops
+    newTag: latest
