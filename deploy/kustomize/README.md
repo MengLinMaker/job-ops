@@ -24,6 +24,12 @@ The app is port-forwarded to:
 http://localhost:3005
 ```
 
+In the homelab cluster, the Service is exposed as:
+
+```text
+http://<node-ip>:31000
+```
+
 ## Production
 
 The manifest set uses:
